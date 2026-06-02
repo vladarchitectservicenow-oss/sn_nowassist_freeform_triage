@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 SN NowAssist FreeForm Triage Engine
-Copyright (C) 2026  Vladimir Kapustin
-License: AGPL-3.0
+Copyright (C) 2026 Vladimir Kapustin
+SPDX-License-Identifier: AGPL-3.0
 """
 import json, re, requests
 from typing import List, Dict, Tuple, Optional

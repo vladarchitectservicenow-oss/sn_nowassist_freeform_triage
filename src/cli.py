@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 CLI for SN NowAssist FreeForm Triage
-Copyright (C) 2026  Vladimir Kapustin
-License: AGPL-3.0
+Copyright (C) 2026 Vladimir Kapustin
+SPDX-License-Identifier: AGPL-3.0
 """
 import argparse, json, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
